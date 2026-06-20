@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+
+  background-image: url("public/fondo.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+@media (max-width: 800px) {
+  body {
+    background-image: url("/public/wpphone.jpg");
+  }
+}
+
+#root {
+  width: 100%;
+  padding: 20px;
+}
+
+input,
+button {
+  padding: 10px 15px;
+  border-radius: 20px;
+  outline: none;
+  border: none;
+}
+
+button {
+  opacity: 0.7;
+  transition: 0.3s;
+}
+
+button:hover {
+  cursor: pointer;
+  opacity: 1;
+}
+
+main {
+  text-align: center;
+  display: flex;
+  gap: 100px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding-bottom: 40px;
+}
+
+h2 {
+  color: rgb(4, 231, 144);
+  margin-bottom: 10px;
+}
+
+p {
+  color: white;
+  margin-bottom: 5px;
+}

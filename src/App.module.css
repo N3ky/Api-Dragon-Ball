@@ -1,0 +1,54 @@
+.wrapImg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+}
+
+.logo {
+  width: min(600px, 90vw);
+}
+
+.wrapInputs {
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  width: min(300px, 90vw);
+  margin: 40px auto;
+  gap: 15px;
+}
+
+.card {
+  background-color: rgba(0, 0, 7, 0.45);
+  color: white;
+  width: 300px;
+  min-height: 470px;
+  border-radius: 20px;
+  box-shadow: 0 3px 20px black;
+  overflow: hidden;
+  backdrop-filter: blur(4px);
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+
+.wrapTexts {
+    padding: 20px;
+}
+
+@media (max-width: 800px) {
+    .logo {
+        width: 95%;
+  }
+
+  .card {
+    width: 90vw;
+    max-width: 320px;
+  }
+}
